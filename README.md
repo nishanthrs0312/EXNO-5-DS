@@ -83,4 +83,6 @@ print("Data Visualization Completed Successfully")
 # Result:
 Thus, data visualization was successfully performed on the Titanic dataset using Matplotlib. Various graphs were plotted to identify passenger survival patterns, gender-based survival, passenger class, and age distribution.
 
+# Summary:
 
+I learned how to perform data visualization using Python's Matplotlib and Pandas libraries. I imported the Titanic dataset and analyzed passenger survival patterns using different visualization techniques such as bar charts and histograms. I visualized the survival count, survival rate based on gender, survival rate according to passenger class, and age distribution of passengers. Through these visualizations, I understood how to identify trends, compare data, and interpret patterns effectively. Thus, I gained practical knowledge of data visualization using Python.
